@@ -1,0 +1,81 @@
+/* ...existing code... */
+
+:root {
+    --navbar-height: 64px;
+    --navbar-color: rgb(50, 50, 50)
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: var(--navbar-height);
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    background: var(--navbar-color);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    z-index: 1000;
+}
+
+.app-content {
+    padding-top: var(--navbar-height);
+}
+
+.navbar {
+    font-weight: 600;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.logo {
+    width: 200px;
+    margin-right: 100px;
+}
+
+.nav-link {
+    color: rgb(133, 133, 133);
+}
+
+.right-navbar {
+    display: flex;
+    gap: 12px;
+    margin-left: auto;
+}
+
+.login-links {
+    display: flex;
+    gap: 12px;
+}
+
+.login-form .login-links {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.form-actions {
+    /* center children horizontally and vertically */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 12px;
+}
+
+/* keep button sizing controlled and not full-width */
+.login-submit {
+    display: inline-block;
+    /* optional: set a max width so the button doesn't stretch too wide */
+    max-width: 320px;
+    width: auto;
+    padding: 8px 14px;
+    /* remove any default margin that could offset centering */
+    margin: 0;
+}
